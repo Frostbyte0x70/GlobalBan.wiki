@@ -1,4 +1,4 @@
 Below you can find a list of all the settings that can be configured per-server using the `/settings` command. You can also view the current settings for your server with `/settings show`.
 
-* `/settings notifications <channel>`: Set which channel bot messages will be sent to. This includes global alerts, global ban notifications, and new server alerts. This should be a restricted channel that only your mods can see.
+* `/settings notifications <channel>`: Set which channel bot messages will be sent to. This includes global alerts, global ban notifications, and new server alerts. This should be a restricted channel that only your mods can see. If the command is run without the `channel` argument, notifications will be disabled.
 * `/settings trust_new_servers <true/false>`: Determines if new servers the bot is added to will be trusted by default. Global bans issued from trusted servers will be applied in this server automatically. Regardless of the value of this setting, whenever the bot is added to a new server, a notification will be sent, allowing you to manually add it to the trusted list if you wish.
