@@ -10,12 +10,12 @@ The bot requires the **Ban Members** permission to work. Make sure you enable it
 Once the bot is added to the server, you can use slash commands to interact with it. Slash commands sometimes take a while to update. If you cannot see any commands for the bot, try waiting a couple minutes or reloading your Discord client.
 
 # Settings
-Once the bot is in the server, the first thing you should do is review its settings and set the values you wish. For a full list of settings, check [Server settings](../Server-settings). At the very least, make sure to **set a notifications channel** so you can receive messages from the bot. This channel should be a private channel visible only to your moderators.
+Once the bot is in the server, the first thing you should do is review its settings and set the values you wish. For a full list of settings, check [Server settings](Server-settings). At the very least, make sure to **set a notifications channel** so you can receive messages from the bot. This channel should be a private channel visible only to your moderators.
 
 You can check the current value of all settings with `/settings show`.
 
 # Set command permissions
-Commands have a default permission required to use them (as listed in [Commands](../Commands)). However, you can individually configure which roles and users can use each command, and which channels it can or cannot be used in. You should make sure that your moderators and admins can use the different commands. To set command permissions, go to `Server Settings > Integrations`. You must have both the Manage Server and Manage Roles permissions to do this.
+Commands have a default permission required to use them (as listed in [Commands](Commands)). However, you can individually configure which roles and users can use each command, and which channels it can or cannot be used in. You should make sure that your moderators and admins can use the different commands. To set command permissions, go to `Server Settings > Integrations`. You must have both the Manage Server and Manage Roles permissions to do this.
 
 # Review trusted servers
 When a server issues a global ban, it will only be automatically applied in your server if the origin server is on your trusted servers list. By default, this list only includes the main server that hosts the bot. You can run `/trusted show` to check what servers the bot is in, and add the ones you'd like to trust with `/trusted add <server id>`.
