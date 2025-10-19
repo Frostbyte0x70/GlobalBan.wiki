@@ -7,7 +7,10 @@ Once that step is completed, the bot can be added by using the invite link provi
 
 The bot requires the **Ban Members** permission to work. Make sure you enable it when adding it to the server, or right after doing so.
 
-Once the bot is added to the server, you can use slash commands to interact with it. Slash commands sometimes take a while to update. If you cannot see any commands for the bot, try waiting a couple minutes or reloading your Discord client.
+Once the bot is added to the server, you can use slash commands to interact with it.
+
+> [!IMPORTANT]
+> Slash commands sometimes take a while to update. If you cannot see any commands for the bot, try waiting a couple minutes or reloading your Discord client.
 
 # Settings
 Once the bot is in the server, the first thing you should do is review its settings and set the values you wish. For a full list of settings, check [Server settings](Server-settings). At the very least, make sure to **set a notifications channel** so you can receive messages from the bot. This channel should be a private channel visible only to your moderators.
