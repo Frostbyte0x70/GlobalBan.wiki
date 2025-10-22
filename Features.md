@@ -1,7 +1,7 @@
 This page documents the main features of the bot.
 
 # Global bans
-The main feature of GlobaBan is the ability to share bans across all servers the bot has been added to. To do this, simply run the `/gban` command from one of the servers, and a ban request will be sent to all other servers. Whether the ban request actually results in the user being banned in the other servers depends on which of them trust your server (see [trust list](#trust-list) below).
+The main feature of GlobalBan is the ability to share bans across all servers the bot has been added to. To do this, simply run the `/gban` command from one of the servers, and a ban request will be sent to all other servers. Whether the ban request actually results in the user being banned in the other servers depends on which of them trust your server (see [trust list](#trust-list) below).
 
 <img width="700" alt="gban command" src="https://github.com/user-attachments/assets/48c2a7e6-4086-48f6-a2ab-ab7db9e20ef3" />
 
