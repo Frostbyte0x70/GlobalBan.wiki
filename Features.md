@@ -25,3 +25,5 @@ You can use the `/alert` command to send a global alert about a user. This can b
 This bot uses Discord's built-in slash command feature, so server admins can freely set who can use each command through `Server Settings > Integrations`.
 
 <img width="400" alt="command permissions" src="https://github.com/user-attachments/assets/b7b68152-f945-4a47-8097-8dc3caba5f9d" />
+
+The full list of commands is documented in [Commands](Commands).
