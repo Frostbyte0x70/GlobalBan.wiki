@@ -10,7 +10,7 @@ The main server will be the first server you add the bot to, and from where you'
 To get a token for your bot, you must register it on https://discord.com/developers/applications.
 
 # Adding the bot to the main server
-Once the bot us running, you can use the invite link printed to the console to invite it to the main server. Once in the server, you can use slash commands to interact with it.
+Once the bot is running, you can use the invite link printed to the console to invite it to the main server. Restart the bot after inviting it, so it can register the main-server-only commands. Once the bot is in the server and its commands are registered, you can use slash commands to interact with it.
 
 > [!IMPORTANT]
 > Slash commands sometimes take a while to update. If you cannot see any commands for the bot, try waiting a couple minutes or reloading your Discord client.
