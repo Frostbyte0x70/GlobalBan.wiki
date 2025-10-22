@@ -7,7 +7,7 @@ The bot requires some configuration values that must be set through environment 
 
 The main server will be the first server you add the bot to, and from where you'll run management commands.
 
-To get a token for your bot, you must register it on https://discord.com/developers/applications.
+To get a token for your bot, you must register it on https://discord.com/developers/applications. If you want others to be able to add the bot to their servers themselves, you need to mark the bot as public. Otherwise, you'll only be able to add it yourself to servers where you have the Manage Server permission.
 
 # Adding the bot to the main server
 Once the bot is running, you can use the invite link printed to the console to invite it to the main server. Restart the bot after inviting it, so it can register the main-server-only commands. Once the bot is in the server and its commands are registered, you can use slash commands to interact with it.
