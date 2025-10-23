@@ -27,8 +27,10 @@ Show the full list of servers the bot has been added to, and which of them are o
 
 Default permission: *Manage server*.
 
-## `/trusted <add|remove> <server id>`
-Adds or removes a server from this server's trusted list.
+## `/trusted <add|remove> <server id|all>`
+Adds or removes a server from this server's trusted list. If the second parameter is 'all', all existing servers will be added or removed from the server's trusted list.
+
+Note that this command is only used for existing servers. New servers the bot is added to will be trusted or not depending on the value of the `trust_new_servers` setting.
 
 Default permission: *Manage server*.
 
