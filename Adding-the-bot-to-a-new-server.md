@@ -1,11 +1,14 @@
 This page documents the steps that should be followed after the bot is added to a new server.
 
-# Preliminary steps
+# Preliminary steps (host)
+These steps must be performed by the host of the bot. If you're reading this as a server admin who wants to add the bot to your server, you can skip this section.
+
 First, the host of the bot must run `/whitelist add <server id>` to allow the bot to be added to the desired server. Otherwise, the bot will leave the server right after being added.
 
-Once that step is completed, the bot can be added by using the invite link provided by the host (this link is printed to the console after the bot starts. It's also available at https://discord.com/developers/applications after marking the bot as public).
+Then the host must retrieve the invite link of the bot. This link is printed to the console after the bot starts. It's also available at https://discord.com/developers/applications after marking the bot as public
 
-The bot requires the **Ban Members** permission to work. Make sure you enable it when adding it to the server, or right after doing so.
+# Inviting the bot
+The bot can be added to the new server by using the invite link provided by the host. The bot requires the **Ban Members** permission to work. Make sure you enable it when adding it to the server, or right after doing so if the bot does not request it.
 
 Once the bot is added to the server, you can use slash commands to interact with it.
 
