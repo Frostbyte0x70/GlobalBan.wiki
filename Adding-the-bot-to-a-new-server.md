@@ -21,6 +21,8 @@ You can check the current value of all settings with `/settings show`.
 Commands have a default permission required to use them (as listed in [Commands](Commands)). However, you can individually configure which roles and users can use each command, and which channels it can or cannot be used in. You should make sure that your moderators and admins can use the different commands. To set command permissions, go to `Server Settings > Integrations`. You must have both the Manage Server and Manage Roles permissions to do this.
 
 # Review trusted servers
-When a server issues a global ban, it will only be automatically applied in your server if the origin server is on your trusted servers list. By default, this list only includes the main server that hosts the bot. You can run `/trusted show` to check what servers the bot is in, and add the ones you'd like to trust with `/trusted add <server id>`.
+When a server issues a global ban, it will only be automatically applied in your server if the origin server is on your trusted servers list. By default, this list only includes the main server that hosts the bot. You can run `/trusted show` to check what servers the bot is in, and add the ones you'd like to trust with `/trusted add <server id>`. To trust all existing servers, you can use `/trusted add all`.
 
 You will still receive ban requests from non-trusted servers, but you can choose whether to manually apply the ban or not for each request.
+
+You can also use `/settings trust_new_servers` to set whether new servers the bot is added to will be trusted by default or not (existing servers must be manually added to the trusted list)
