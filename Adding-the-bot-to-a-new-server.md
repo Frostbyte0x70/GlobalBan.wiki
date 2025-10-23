@@ -28,4 +28,4 @@ When a server issues a global ban, it will only be automatically applied in your
 
 You will still receive ban requests from non-trusted servers, but you can choose whether to manually apply the ban or not for each request.
 
-You can also use `/settings trust_new_servers` to set whether new servers the bot is added to will be trusted by default or not (existing servers must be manually added to the trusted list)
+You can also use `/settings trust_new_servers` to set whether new servers the bot is added to will be trusted by default or not (existing servers must be manually added to the trusted list).
