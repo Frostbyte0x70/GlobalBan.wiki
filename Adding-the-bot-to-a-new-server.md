@@ -1,4 +1,4 @@
-This page documents the steps that should be followed after the bot is added to a new server.
+This page documents the steps that should be followed to add the bot to a new server.
 
 # Preliminary steps (host)
 These steps must be performed by the host of the bot. If you're reading this as a server admin who wants to add the bot to your server, you can skip this section.
