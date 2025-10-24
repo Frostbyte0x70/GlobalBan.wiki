@@ -15,8 +15,11 @@ Once the bot is added to the server, you can use slash commands to interact with
 > [!IMPORTANT]
 > Slash commands sometimes take a while to update. If you cannot see any commands for the bot, try waiting a couple minutes or reloading your Discord client.
 
+# Bot role
+When you invite the bot, a new role with the same name as the bot will be created. The bot can only ban people whose highest role is under the bot role, so make sure to move the bot role up in the role list so bans are correctly applied. However, you shouldn't place it above your moderator role for security reasons.
+
 # Settings
-Once the bot is in the server, the first thing you should do is review its settings and set the values you wish. For a full list of settings, check [Server settings](Server-settings). At the very least, make sure to **set a notifications channel** so you can receive messages from the bot. This channel should be a private channel visible only to your moderators.
+Once the bot is in the server, one of the first things you should do is review its settings and set the values you wish. For a full list of settings, check [Server settings](Server-settings). At the very least, make sure to **set a notifications channel** so you can receive messages from the bot. This channel should be a private channel visible only to your moderators.
 
 You can check the current value of all settings with `/settings show`.
 
