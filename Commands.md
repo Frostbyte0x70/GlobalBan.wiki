@@ -19,6 +19,7 @@ Default permission: *Manage server*.
 
 ## `/settings <setting> <value>`
 Change the value of a setting for the current server.
+Check [Server settings](Server-settings) for a list of all the available settings.
 
 Default permission: *Manage server*.
 
